@@ -40,3 +40,8 @@ restorecon -Rv /shared
 - Root access handled via sudo
 - SELinux was not disabled
 - Permissions tested using non-root user
+## Verification
+- Verified user access using non-root account
+- Verified SELinux enforcing mode
+- Verified network connectivity after gateway correction
+- Successfully pushed lab to GitHub
