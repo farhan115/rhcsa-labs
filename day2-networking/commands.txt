@@ -1,0 +1,13 @@
+# RHCSA Day 2 – Network Configuration
+
+hostnamectl set-hostname station.domain40.example.com
+
+nmcli con show
+
+nmcli con mod enp0s3 \
+ipv4.method manual \
+ipv4.addresses 172.24.40.40/24 \
+ipv4.gateway 172.24.40.1 \
+ipv4.dns 172.24.40.1
+
+nmcli con up enp0s3

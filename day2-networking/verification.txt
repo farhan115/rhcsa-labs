@@ -1,0 +1,8 @@
+hostname
+ip addr show enp0s3
+ip route
+cat /etc/resolv.conf
+
+NOTE:
+Ping failure is expected in isolated RHCSA lab.
+Configuration is correct and persistent.
