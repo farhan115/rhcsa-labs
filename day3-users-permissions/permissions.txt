@@ -1,0 +1,4 @@
+mkdir /shared
+chmod +t /shared
+chown root:admins /shared
+ls -ld /shared

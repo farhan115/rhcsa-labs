@@ -1,0 +1,10 @@
+# Ubuntu
+apt install openssh-server -y
+systemctl start ssh
+systemctl enable ssh
+systemctl status ssh
+
+# RHCSA (RHEL/Rocky/Alma)
+systemctl start sshd
+systemctl enable sshd
+systemctl status sshd

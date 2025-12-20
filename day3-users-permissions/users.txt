@@ -1,0 +1,6 @@
+useradd john
+passwd john
+groupadd admins
+usermod -aG admins john
+chage -M 60 john
+id john
