@@ -1,0 +1,1 @@
+The README explains each command and why it was used, documents how you resolved the 403 Forbidden and verified 200 OK, and includes a troubleshooting table and seven interview Q&As. It also records the two remaining checks for the original exercise: serving the supplied example.html once its URL is available and verifying access from another machine.
